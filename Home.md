@@ -16,9 +16,9 @@ configure:
 - after its working as expected then add: "@reboot /usr/sbin/UnifiVideo.sh" to "sudo cronjob -e"
 
 json file:
-json configuration file is structured so more configuration can be stored and removed from python code.
-json file structured so one single mqtt message can update multiple cameras.
-I use this to add temperature to my unifi camera feeds, so if you had multiple outside cameras but only one temp sensor this code can update all outside cameras.
+- json configuration file is structured so more configuration can be stored and removed from python code.
+- json file structured so one single mqtt message can update multiple cameras.
+- I use this to add temperature to my unifi camera feeds, I have one outside sensor and temp details are applied to all outside cameras.
 
 anyways - have a burn if its tickles your fancy - let me know if you have any issues.
 
