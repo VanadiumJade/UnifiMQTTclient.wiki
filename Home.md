@@ -9,14 +9,11 @@ File locations:
 - /usr/sbin/UnifiVideo.py
 - /usr/sbin/UnifiVideo.sh
 
-cronjob:
-run "cronjob -e"
-
 configure:
-edit py file (search for xxx - all must be replaced with your details)
-edit json file (get cameraID from unifi - I got mine from RTSP stream url)
-run py file manually first and make sure it works - it will keep repeating "starting" if there is any failure
-after its working as expected then add: "@reboot /usr/sbin/UnifiVideo.sh" to "sudo cronjob -e"
+- edit py file (search for xxx - all must be replaced with your details)
+- edit json file (get cameraID from unifi - I got mine from RTSP stream url)
+- run py file manually first and make sure it works - it will keep repeating "starting" if there is any failure
+- after its working as expected then add: "@reboot /usr/sbin/UnifiVideo.sh" to "sudo cronjob -e"
 
 json file:
 json configuration file is structured so more configuration can be stored and removed from python code.
