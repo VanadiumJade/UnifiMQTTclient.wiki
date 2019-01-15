@@ -5,9 +5,9 @@ I dont normally use python as a language so it probably looks like it was writte
 There is quite a bit of room for improvement. But its functional.
 
 File locations:
-/etc/UnifiCamera.json
-/usr/sbin/UnifiVideo.py
-/usr/sbin/UnifiVideo.sh
+- /etc/UnifiCamera.json
+- /usr/sbin/UnifiVideo.py
+- /usr/sbin/UnifiVideo.sh
 
 cronjob:
 run "cronjob -e"
