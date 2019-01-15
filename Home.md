@@ -13,6 +13,7 @@ configure:
 - edit py file (only config in this file is location of config file) 
 - edit json file (get cameraID from unifi - I got mine from RTSP stream url)
 - run py file manually first and make sure it works - it will keep repeating "starting" if there is any failure
+- "sudo chmod u+x /usr/sbin/UnifiVideo.sh"
 - after its working as expected then add: "@reboot /usr/sbin/UnifiVideo.sh" to "sudo cronjob -e"
 
 json file:
